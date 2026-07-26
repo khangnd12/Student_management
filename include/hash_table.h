@@ -1,20 +1,29 @@
 #ifndef HASH_TABLE_H
 #define HASH_TABLE_H
 
-
 #include <vector>
 #include <student.h>
 #include <string>
 using namespace std;
 
+struct node {
+    student data;
+    node* next;
+    node(student s): data(s), next(nullptr) {}
+};
 
-const int size = 1000;
+struct studentMap{
+    int capacity;
+    vector<node*> table;
+};
+
+const int capacity = 1000;
 
 
 int hashFunc(const string& studentID);
-bool addStudent (vector<student> Hash_map, const student& student);
-student* searchStudent(vector<student> Hash_map, const string& studentID);
-bool deleteStudent (vector<student> Hash_map, const string& studentID);
-vector<student> getAll (vector<student> Hash_map);
+bool addStudent (studentMap &map, const student& student);
+student* searchStudent(const studentMap &map, const string& studentID);
+bool deleteStudent (studentMap &map, const string& studentID);
+vector<student> getAll (studentMap &map);
 
 #endif

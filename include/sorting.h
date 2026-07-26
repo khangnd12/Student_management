@@ -7,7 +7,7 @@
 using namespace std;
 
 
-void mergeSort(vector<student>&student);
-void quickSort(vector<student>& student, int low, int high);
+void mergeSortByGPA(vector<student>&student);
+void quickSortByName(vector<student>& student, int low, int high);
 
 #endif
