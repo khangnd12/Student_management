@@ -17,13 +17,13 @@ struct studentMap{
     vector<node*> table;
 };
 
-const int capacity = 1000;
 
-
-int hashFunc(const string& studentID);
-bool addStudent (studentMap &map, const student& student);
-student* searchStudent(const studentMap &map, const string& studentID);
+void initMap(studentMap& map, int size);
+int hashFunc(const string& studentID, int capacity);
+void addOrUpdateStudent (studentMap &map, const student& s);
+student* searchStudent(studentMap &map, const string& studentID);
 bool deleteStudent (studentMap &map, const string& studentID);
-vector<student> getAll (studentMap &map);
+vector<student> getAll (const studentMap& map);
+void clearMap(studentMap& map);
 
 #endif

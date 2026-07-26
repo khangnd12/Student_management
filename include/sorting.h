@@ -3,11 +3,14 @@
 
 
 #include <vector>
+#include <string>
 #include <student.h>
 using namespace std;
 
 
-void mergeSortByGPA(vector<student>&student);
-void quickSortByName(vector<student>& student, int low, int high);
+void mergeSortByGPA(vector<student>& students);
+void quickSortByName(vector<student>& students, int low, int high);
+vector<student> filterByMajor(vector<student>& students, string major);
+double calculateAverageGPA(vector<student>& students);
 
 #endif

@@ -12,7 +12,7 @@ struct student{
     string gender;
     string dateOfBirth;
     string major;
-    int enrollmentYEar;
+    int enrollmentYear;
     int total_CompleteCredits;
     double gpa;
     string email;
