@@ -6,6 +6,6 @@
 
 bool ensureFileExists(const std::string& filename);
 bool loadFromFile(studentMap& map, const std::string& filename);
-bool saveToFile(const studentMap& map,const std::string& filename);
+bool saveToFile(const studentMap& map, const std::string& filename);
 
 #endif
